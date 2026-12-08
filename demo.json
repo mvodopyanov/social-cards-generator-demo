@@ -1,0 +1,60 @@
+{
+  "format": "storis",
+  "palitra": "more",
+  "papka_vyhoda": "output",
+  "podval": "ДЕМОНСТРАЦИЯ · ДАННЫЕ ВЫМЫШЛЕНЫ",
+  "kadry": [
+    {
+      "imya": "01_process",
+      "foto": "demo-background.png",
+      "fokus": 0,
+      "sekcii": [
+        {
+          "vid": "nadzagolovok",
+          "tekst": "АВТОМАТИЗАЦИЯ КОНТЕНТА"
+        },
+        {
+          "vid": "zagolovok",
+          "tekst": [
+            "Одна система.",
+            "Разные форматы."
+          ]
+        },
+        {
+          "vid": "punkty",
+          "tekst": [
+            "Задание в JSON",
+            "Единая палитра",
+            "Сборка серии PNG"
+          ]
+        }
+      ]
+    },
+    {
+      "imya": "02_quality",
+      "foto": "demo-background.png",
+      "fokus": 0,
+      "sekcii": [
+        {
+          "vid": "nadzagolovok",
+          "tekst": "КОНТРОЛЬ РЕЗУЛЬТАТА"
+        },
+        {
+          "vid": "zagolovok",
+          "tekst": [
+            "Контент отдельно.",
+            "Оформление отдельно."
+          ]
+        },
+        {
+          "vid": "punkty",
+          "tekst": [
+            "Перенос строк",
+            "Безопасные поля",
+            "Проверка читаемости"
+          ]
+        }
+      ]
+    }
+  ]
+}
